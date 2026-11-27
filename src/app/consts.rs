@@ -7,6 +7,17 @@ use std::path::PathBuf;
 pub const APP_NAME: &str = "PrometheusCS";
 /// The lower-case program name, from `Cargo.toml`; prefixes temporary files and print jobs.
 pub const PROGRAM_NAME: &str = env!("CARGO_PKG_NAME");
+/// The author of the Rust port and of its enhancements.
+pub const AUTHOR: &str = "Julio C. B. Gardona";
+/// The authors of the original simulator, CircuitJS1.
+pub const ORIGINAL_AUTHORS: [&str; 2] = ["Paul Falstad", "Iain Sharp"];
+/// Title of the About dialog's credit section for the author of the port.
+pub const PORT_CREDIT_TITLE: &str = "Porte em Rust e melhorias";
+/// Title of the About dialog's credit section for the authors of the original.
+pub const ORIGINAL_CREDIT_TITLE: &str = "Simulador original (CircuitJS1)";
+/// The copyright line of the About dialog.
+pub const ABOUT_COPYRIGHT: &str =
+    "© Paul Falstad e Iain Sharp (CircuitJS1); porte em Rust e melhorias: Julio C. B. Gardona";
 /// The application id registered with GTK.
 pub const APP_ID: &str = "org.prometheuscs.App";
 

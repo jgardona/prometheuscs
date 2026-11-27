@@ -6,6 +6,9 @@ Este guia descreve tudo o que o prometheuscs faz e como usar. Se é a primeira v
 Os nomes dos menus aparecem aqui como na janela. Onde o CircuitJS1 original não tem tradução,
 o menu fica em inglês (por exemplo, as categorias do menu Desenhar).
 
+**Créditos.** O prometheuscs é um porte em Rust, com melhorias, feito por Julio C. B. Gardona.
+O simulador original, CircuitJS1, é de Paul Falstad e Iain Sharp.
+
 ## Sumário
 
 1. [Primeiros passos](#1-primeiros-passos)
@@ -449,7 +452,7 @@ Menu **Arquivo**:
 | Recuperar Salvamento Automático | Reabre a cópia automática |
 | Imprimir… (Ctrl+P) | Imprime ajustado à página |
 | Tela Cheia (F11) | |
-| Sobre… | |
+| Sobre… | Versão, autoria e licença |
 
 - **Formatos.** O programa abre e grava os dois formatos do CircuitJS1: o **texto** (uma linha
   por componente, que começa com `$` e as opções do circuito) e o **XML** (`<cir>…</cir>`). Ele

@@ -67,11 +67,14 @@ pub fn about(parent: &impl IsA<gtk::Widget>) {
     d.set_comments(
         "Simulador de circuitos: um porte em Rust do CircuitJS1 com interface GTK4 e libadwaita.",
     );
+    d.set_developer_name(super::consts::AUTHOR);
+    d.add_credit_section(Some(super::consts::PORT_CREDIT_TITLE), &[super::consts::AUTHOR]);
+    d.add_credit_section(
+        Some(super::consts::ORIGINAL_CREDIT_TITLE),
+        &super::consts::ORIGINAL_AUTHORS,
+    );
     d.set_license_type(gtk::License::Gpl20);
-    d.set_copyright(&format!(
-        "© Paul Falstad e Iain Sharp (CircuitJS1); porte {}",
-        super::consts::PROGRAM_NAME
-    ));
+    d.set_copyright(super::consts::ABOUT_COPYRIGHT);
     d.set_website("https://github.com/pfalstad/circuitjs1");
     d.present(Some(parent));
 }

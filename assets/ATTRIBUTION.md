@@ -1,6 +1,6 @@
 # Asset attribution
 
-All assets below come from CircuitJS1 (https://github.com/pfalstad/circuitjs1),
+The assets in the first table come from CircuitJS1 (https://github.com/pfalstad/circuitjs1),
 copyright Paul Falstad and Iain Sharp, licensed GPL-2.0-or-later. prometheuscs is
 distributed under the same licence.
 
@@ -13,6 +13,8 @@ distributed under the same licence.
 | `assets/icons/ui/*.svg` | `war/font/fontello.svg` | Glyphs from Fontello (Font Awesome and others); see `war/font/LICENSE.txt` in the original for the glyph licences |
 
 ## Imagens do próprio projeto
+
+Material próprio do projeto, de Julio C. B. Gardona, sob GPL-2.0-or-later. Os circuitos que aparecem nas capturas são do CircuitJS1.
 
 | Asset | Origem |
 |-------|--------|

@@ -505,7 +505,7 @@ PREAMBULO = r"""\documentclass[11pt,a4paper,twoside,openany]{book}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,positioning}
 \usepackage[hidelinks,colorlinks=true,linkcolor=PCblue,urlcolor=PCblue,citecolor=PCblue,
-  pdftitle={Circuitos de exemplo do PrometheusCS},pdfauthor={Projeto PrometheusCS},pdflang={pt-BR}]{hyperref}
+  pdftitle={Circuitos de exemplo do PrometheusCS},pdfauthor={Julio C. B. Gardona},pdflang={pt-BR}]{hyperref}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.55em plus 0.15em}
 \setlength{\emergencystretch}{3em}
@@ -538,6 +538,8 @@ CAPA = r"""\begin{document}
 {\fontsize{22}{26}\selectfont\color{PCblue} do PrometheusCS\par}
 \vspace{0.8cm}
 {\large Objetivo, teoria, resultados esperados e o que observar\\ em %(n)d circuitos do simulador\par}
+\vspace{0.6cm}
+{\large Porte em Rust e explicações: Julio C. B. Gardona\par}
 \vspace{1.0cm}
 %(capa)s
 \vfill
@@ -570,9 +572,9 @@ equações, os resultados esperados e o que observar no simulador.
 \end{itemize}
 
 \subsection*{Origem e licença}
-Os circuitos vêm da coleção do simulador original de Paul Falstad e Iain Sharp (CircuitJS1); a
-explicação é deste projeto. O PrometheusCS é distribuído sob a licença GPL-2.0-or-later, os mesmos
-termos do CircuitJS1.
+Os circuitos vêm da coleção do simulador original de Paul Falstad e Iain Sharp (CircuitJS1); o
+porte em Rust e as explicações são de Julio C. B. Gardona.
+O PrometheusCS é distribuído sob a licença GPL-2.0-or-later, os mesmos termos do CircuitJS1.
 
 \tableofcontents
 \mainmatter

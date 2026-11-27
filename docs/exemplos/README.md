@@ -2,6 +2,8 @@
 
 Documentação científica de cada circuito do menu **Exemplos de Circuitos**: o objetivo, o circuito, a teoria com as equações, os resultados esperados e o que observar no simulador. Os documentos são escritos por categoria; uma categoria só aparece como *documentado* quando todos os seus exemplos têm documento.
 
+Os circuitos vêm do CircuitJS1, de Paul Falstad e Iain Sharp; as explicações são de Julio C. B. Gardona.
+
 Cada documento tem a seção **Símbolos e parâmetros**, que define os símbolos que usa; o [glossário de símbolos e parâmetros](../glossario-simbolos.md) reúne todos eles e explica os campos das tabelas de componentes.
 
 > Este índice é gerado por `cargo run --release --bin exdocs -- sync`; não o edite à mão.

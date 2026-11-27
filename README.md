@@ -18,6 +18,8 @@ original, um dos simuladores de circuitos interativos mais conhecidos e usados n
 eletrônica. O CircuitJS1 é a versão dele para o navegador, à qual **Iain Sharp** também deu
 contribuições importantes; os dois assinam os direitos autorais do código.
 
+O porte para Rust e as melhorias deste projeto são de **Julio C. B. Gardona**.
+
 O prometheuscs é um **porte** dessa obra, não uma criação independente:
 
 - os modelos dos componentes, a análise nodal modificada e o formato de arquivo seguem o
@@ -32,7 +34,8 @@ controladas de dois terminais, as expressões que leem o circuito pelo nome (`v(
 `i(nome)`), os rótulos de voltímetros e amperímetros e as demais listadas em
 [specs/006-circuitjs5-feature-sync/](specs/006-circuitjs5-feature-sync/spec.md).
 
-Se você gosta deste programa, o crédito é de Paul Falstad e Iain Sharp. O original está em
+Se você gosta deste programa, o crédito do simulador original é de Paul Falstad e Iain Sharp; o
+do porte em Rust e das melhorias, de Julio C. B. Gardona. O original está em
 <https://github.com/pfalstad/circuitjs1> e a versão online em <https://www.falstad.com/circuit/>.
 
 ## O que é diferente
@@ -122,6 +125,8 @@ famílias de componentes. Código de produção não usa `unwrap`, `expect` nem 
 
 GPL-2.0-or-later, os mesmos termos do CircuitJS1 (copyright Paul Falstad e Iain Sharp), de onde
 este projeto deriva. Veja [LICENSE](LICENSE).
+
+Porte em Rust e melhorias: Julio C. B. Gardona.
 
 Política dos arquivos-fonte:
 

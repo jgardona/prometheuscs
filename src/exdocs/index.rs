@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
 //! Which examples have a document, and the index of the documents.
 
+use crate::app::consts::AUTHOR;
 use crate::app::examples::{ExampleItem, ExampleList};
 use std::collections::BTreeSet;
 
@@ -99,6 +100,10 @@ circuito, a teoria com as equações, os resultados esperados e o que observar n
 documentos são escritos por categoria; uma categoria só aparece como *documentado* quando todos os \
 seus exemplos têm documento.\n\n",
     );
+    out.push_str(&format!(
+        "Os circuitos vêm do CircuitJS1, de Paul Falstad e Iain Sharp; as explicações são de \
+{AUTHOR}.\n\n"
+    ));
     out.push_str(
         "Cada documento tem a seção **Símbolos e parâmetros**, que define os símbolos que usa; o \
 [glossário de símbolos e parâmetros](../glossario-simbolos.md) reúne todos eles e explica os campos \
@@ -242,6 +247,14 @@ mod tests {
         assert!(idx.contains("| Basics | documentado | documentado |"), "{idx}");
         assert!(idx.contains("| Filters | documentado | pendente (0 de 3) |"), "{idx}");
         assert!(idx.contains("glossario-simbolos.md"), "{idx}");
+    }
+
+    #[test]
+    fn the_index_credits_the_circuits_and_the_explanations() {
+        let idx = render_index(&parse_setup_list(MENU), &none(), &none());
+        let credit = "Os circuitos vêm do CircuitJS1, de Paul Falstad e Iain Sharp; as \
+                      explicações são de Julio C. B. Gardona.";
+        assert!(idx.contains(credit), "{idx}");
     }
 
     #[test]
