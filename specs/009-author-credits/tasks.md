@@ -206,7 +206,7 @@ the credit, and the generated files keep it when rebuilt.
   `pdftotext -f 1 -l 4 docs/livro-circuitos-de-exemplo.pdf -` shows the name on the title page and
   in "Sobre este livro" next to the original authors. The title page prints the `HEAD` hash: tell
   the user that it points at the sources only if they were committed before this step
-- [ ] T021 [US3] Run `cargo test --test credits --test example_docs` and
+- [X] T021 [US3] Run `cargo test --test credits --test example_docs` and
   `cargo test --lib exdocs::index`; all must pass
 
 **Checkpoint**: all seven surfaces carry the credit
@@ -215,7 +215,7 @@ the credit, and the generated files keep it when rebuilt.
 
 ## Phase 6: Polish & Cross-Cutting Concerns
 
-- [ ] T022 Run `cargo fmt --check`, `cargo clippy --all-targets -- -D warnings` and `cargo test`;
+- [X] T022 Run `cargo fmt --check`, `cargo clippy --all-targets -- -D warnings` and `cargo test`;
   fix any failure in the files this feature touched (`src/app/consts.rs`, `src/app/dialogs.rs`,
   `src/exdocs/index.rs`, `tests/credits.rs`)
 - [X] T023 Check that `tests/credits.rs` passes without the interface and with a family left out,
